@@ -21,6 +21,9 @@
 | 🦷 **[ClinicPilot 回診通](https://github.com/Hayatelin/clinicpilot)** | Vertical **AI agent for clinics** — automates patient recall & reminders with human-in-the-loop approval and outcome-based ROI. | **[▶ Live demo](https://hayatelin.github.io/clinicpilot/)** |
 | 🤖 **[AgentForge](https://github.com/Hayatelin/agentforge)** | Lightweight **multi-agent workflow CLI** — define agents & tasks in YAML, run a DAG with checkpoints. Runs offline. | `agentforge run workflow.yaml` |
 | 🏠 **[LocalMind](https://github.com/Hayatelin/localmind)** | **Privacy-first local AI assistant** — plug-in skills, SQLite memory, works with Ollama / LM Studio. Data never leaves your machine. | `python -m localmind` |
+| 🛡️ **[secscan](https://github.com/Hayatelin/secscan-skill)** | **Security pre-flight** for AI coding agents — secrets, eval/exec, SQLi. CLI · GitHub Action · pre-commit · skill. | `pip install secscan-skill` |
+| 🚀 **[founder-skills](https://github.com/Hayatelin/founder-skills)** | **Claude Code skills pack** for founders — market research, pricing, MVP spec, growth, fundraising. | drop into `.claude/skills/` |
+| 🧰 **[devsecops-skills](https://github.com/Hayatelin/devsecops-skills)** | **Security skills pack** for Claude Code — audit, threat-model, secure review, harden. | drop into `.claude/skills/` |
 
 > 🦷 **[Open the ClinicPilot live demo →](https://hayatelin.github.io/clinicpilot/)** — runs in your browser, no install.
 
